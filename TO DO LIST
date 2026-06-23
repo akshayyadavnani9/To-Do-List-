@@ -1,0 +1,83 @@
+# 📝 To-Do List Application (Python Tkinter)
+
+## 📌 Description
+
+This project is a simple **To-Do List GUI application** developed using Python and Tkinter.
+It allows users to add tasks and delete tasks through an easy-to-use graphical interface.
+
+---
+
+## 🚀 Features
+
+* Add new tasks
+* Delete selected tasks
+* Simple and clean GUI
+* Beginner-friendly project
+
+---
+
+## 🛠️ Technologies Used
+
+* Python 3
+* Tkinter (built-in GUI library)
+
+---
+
+## 📂 Project Structure
+
+```
+CODETECH_INTERNSHIP/
+│
+└── Todo_app/
+    ├── todo.py
+    └── README.md
+```
+
+---
+
+## ▶️ How to Run
+
+1. Open the project folder in VS Code
+2. Open Terminal
+3. Run the following command:
+
+```
+python todo.py
+```
+
+4. The To-Do List application window will open
+
+---
+
+## 📸 Output
+
+The application window contains:
+
+* Text input field
+* Add Task button
+* Delete Task button
+* List of tasks
+
+---
+
+## 🎯 Objective
+
+This project is created as part of an internship to learn:
+
+* Python GUI development
+* Event handling
+* Basic project structure
+
+---
+
+## 👨‍💻 Author
+
+* Akshay Kumar
+
+---
+
+## 📌 GitHub Link
+
+(Add your repository link here after uploading)
+
+---
